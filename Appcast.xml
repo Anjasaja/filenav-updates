@@ -5,6 +5,18 @@
 
         <item>
     <title>Version 1.1</title>
+    <sparkle:version>24</sparkle:version>
+    <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>12.4</sparkle:minimumSystemVersion>
+    <pubDate>Tue, 29 Dec 2026 11:02:57 +0700</pubDate>
+    <link>https://www.filenav.app/release-notes</link>
+    <enclosure url="https://anjasaja.github.io/filenav-updates/FileNav.zip"
+               sparkle:edSignature="oOSz3SQGS7ey2rgv0RAkEuJolutQLDmqsFjVgI2m6ebYKU0tDTllbtI0JxrSHvLHFk23n2gBG0MNyUT1oKP/Dw=="
+               length="4073268"
+               type="application/octet-stream" />
+</item>
+        <item>
+    <title>Version 1.1</title>
     <sparkle:version>23</sparkle:version>
     <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
     <sparkle:minimumSystemVersion>12.4</sparkle:minimumSystemVersion>
